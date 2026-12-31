@@ -548,8 +548,13 @@
     const meta = appData.meta;
     document.title = `Neujahrsbingo ${meta.old_year}/${meta.new_year}`;
     startTitle.textContent = `Frohes Neues Jahr ${meta.new_year}!`;
+    const speechLabel = `Neujahrsansprache ${meta.old_year}/${meta.new_year}`;
+    const speechHtml = meta.video_url
+      ? `<a class="speech-link" href="${escapeHtml(meta.video_url)}" target="_blank" rel="noopener noreferrer">${speechLabel} <span class="ext-arrow" aria-hidden="true">&#8599;</span></a>`
+      : `<strong>${speechLabel}</strong>`;
+
     startSubtitle.innerHTML =
-      `<strong>Neujahrsansprache ${meta.old_year}/${meta.new_year}</strong><br>` +
+      `${speechHtml}<br>` +
       `${escapeHtml(meta.chancellor)}.`;
     startCredits.textContent = meta.guest_credits || "";
     startCredits.classList.toggle("hidden", !meta.guest_credits);

@@ -167,6 +167,27 @@ body {
   color: #263445;
 }
 
+.speech-link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 3px;
+  font-weight: 700;
+  color: var(--navy);
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  transition: color 0.15s ease;
+}
+
+.speech-link:hover {
+  color: #B8860B;
+}
+
+.speech-link .ext-arrow {
+  font-size: 0.85em;
+  text-decoration: none;
+}
+
 .rules {
   font-size: 0.92rem;
   line-height: 1.4;
