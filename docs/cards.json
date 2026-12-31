@@ -1,0 +1,1251 @@
+{
+  "version": 1,
+  "grid_size": 7,
+  "center_cell": 24,
+  "seed": 20262027,
+  "meta": {
+    "old_year": 2026,
+    "new_year": 2027,
+    "chancellor": "unseres Bundeskanzlers Friedrich Merz",
+    "video_url": "https://www.bundesregierung.de/breg-de/mediathek/neujahrsansprache-kanzler-2027-2467790",
+    "guest_credits": "Mit Gastbeiträgen von Johannes Reichart / BR24 (Geburtenkrise & Familien, Das wurde 2026 besser), Frank-Walter Steinmeier (Weihnachtsansprache 2026), Markus Söder (Neujahrsansprache 2026/2027), Cem Özdemir (Neujahrsansprache 2026/2027), Friedrich Merz (Neujahrsansprache 2025/2026), Papst Leo XIV. (Weihnachtsbotschaft 2026), Der Postillon, Make Economy Great Again (MEGA-Neujahrsansprache), Gernot Hassknecht (heute-show), Urban Priol (TILT! 2026) & BR Kontrovers, Achim Truger / Surplus, Lage der Nation (Folge 508), Gute Nachrichten 2026 & Wort des Jahres, Jahresrückblick 2026 sowie Laura Matthes."
+  },
+  "cards": [
+    {
+      "id": 1,
+      "salt": "c1036da7de1076b2",
+      "valid_lines": [
+        "b9935a3693bcdc6108f1f2fe",
+        "d86891821ce399b595c10e6e"
+      ],
+      "cells": [
+        {
+          "text": "Bildungschancen Ihrer Kinder",
+          "hyph": "Bil­dungs­chan­cen Ihrer Kinder"
+        },
+        {
+          "text": "Mit Tatkraft und Kompass",
+          "hyph": "Mit Tat­kraft und Kom­pass"
+        },
+        {
+          "text": "Nicht mehr bezahlbar",
+          "hyph": "Nicht mehr bezahl­bar"
+        },
+        {
+          "text": "Freiheitliche Demokratie",
+          "hyph": "Frei­heit­li­che Demo­kra­tie"
+        },
+        {
+          "text": "Schlimmste Waldbrände",
+          "hyph": "Schlimmste Wald­brände"
+        },
+        {
+          "text": "Ein unkomplizierter Staat",
+          "hyph": "Ein unkom­pli­zier­ter Staat"
+        },
+        {
+          "text": "Dieser Albtraum",
+          "hyph": "Dieser Alb­traum"
+        },
+        {
+          "text": "Noch stärker ins Umsetzen kommen",
+          "hyph": "Noch stär­ker ins Umset­zen kommen"
+        },
+        {
+          "text": "Deutscher Schulpreis",
+          "hyph": "Deut­scher Schul­preis"
+        },
+        {
+          "text": "Geheimdienstreform",
+          "hyph": "Geheim­dienst­re­form"
+        },
+        {
+          "text": "Stabilität in Europa",
+          "hyph": "Sta­bi­li­tät in Europa"
+        },
+        {
+          "text": "Lifestyle-Teilzeit",
+          "hyph": "Life­style-Teil­zeit"
+        },
+        {
+          "text": "Vereine und Kirchen",
+          "hyph": "Ver­eine und Kir­chen"
+        },
+        {
+          "text": "Partielle Sonnenfinsternis",
+          "hyph": "Par­ti­elle Son­nen­fins­ter­nis"
+        },
+        {
+          "text": "Wir leben in Sicherheit",
+          "hyph": "Wir leben in Sicher­heit"
+        },
+        {
+          "text": "Femizid",
+          "hyph": "Femi­zid"
+        },
+        {
+          "text": "Zverev Nummer 1",
+          "hyph": "Zverev Nummer 1"
+        },
+        {
+          "text": "KI übernimmt bald den eigenen Job",
+          "hyph": "KI über­nimmt bald den eige­nen Job"
+        },
+        {
+          "text": "Fürsorge und Solidarität",
+          "hyph": "Für­sorge und Soli­da­ri­tät"
+        },
+        {
+          "text": "Stolz auf unser Land",
+          "hyph": "Stolz auf unser Land"
+        },
+        {
+          "text": "GTA 6",
+          "hyph": "GTA 6"
+        },
+        {
+          "text": "Silicon Valley Europas",
+          "hyph": "Sili­con Valley Euro­pas"
+        },
+        {
+          "text": "Ich kann Ihnen keine Wunder versprechen",
+          "hyph": "Ich kann Ihnen keine Wunder ver­spre­chen"
+        },
+        {
+          "text": "Wohlstand für Alle",
+          "hyph": "Wohl­stand für Alle"
+        },
+        {
+          "text": "Herausfordernder Weg",
+          "hyph": "Her­aus­for­dern­der Weg"
+        },
+        {
+          "text": "Solarstrom-Rekord",
+          "hyph": "Solar­strom-Rekord"
+        },
+        {
+          "text": "Von ganzem Herzen",
+          "hyph": "Von ganzem Herzen"
+        },
+        {
+          "text": "Zuckersteuer",
+          "hyph": "Zucker­steuer"
+        },
+        {
+          "text": "Im besten Interesse",
+          "hyph": "Im besten Inter­esse"
+        },
+        {
+          "text": "Moderne Industrie",
+          "hyph": "Moderne Indus­trie"
+        },
+        {
+          "text": "Soldatinnen und Soldaten",
+          "hyph": "Sol­da­tin­nen und Sol­da­ten"
+        },
+        {
+          "text": "Starker Mittelstand",
+          "hyph": "Star­ker Mit­tel­stand"
+        },
+        {
+          "text": "Notwendige Reformen",
+          "hyph": "Not­wen­dige Refor­men"
+        },
+        {
+          "text": "Visionäre Kraft",
+          "hyph": "Visio­näre Kraft"
+        },
+        {
+          "text": "Schöner Jahreswechsel",
+          "hyph": "Schö­ner Jah­res­wech­sel"
+        },
+        {
+          "text": "Gegenmittel zu Hass und Wut",
+          "hyph": "Gegen­mit­tel zu Hass und Wut"
+        },
+        {
+          "text": "Mit Entschlossenheit",
+          "hyph": "Mit Ent­schlos­sen­heit"
+        },
+        {
+          "text": "Frühkoordinierung",
+          "hyph": "Früh­ko­or­di­nie­rung"
+        },
+        {
+          "text": "Altersvorsorgedepot",
+          "hyph": "Alters­vor­sor­ge­de­pot"
+        },
+        {
+          "text": "Kälte im Gazastreifen",
+          "hyph": "Kälte im Gaza­strei­fen"
+        },
+        {
+          "text": "Politik der Mitte",
+          "hyph": "Poli­tik der Mitte"
+        },
+        {
+          "text": "Dauerempörung",
+          "hyph": "Dau­er­em­pö­rung"
+        },
+        {
+          "text": "Weitere Sozialkürzungen",
+          "hyph": "Wei­tere Sozi­al­kür­zun­gen"
+        },
+        {
+          "text": "Rechnung an der Tankstelle",
+          "hyph": "Rech­nung an der Tank­stelle"
+        },
+        {
+          "text": "Startupdetector",
+          "hyph": "Start­up­de­tec­tor"
+        },
+        {
+          "text": "Vertrauen wir unserer Stärke",
+          "hyph": "Ver­trauen wir unse­rer Stärke"
+        },
+        {
+          "text": "Beitragszuschuss für Kita-Kinder",
+          "hyph": "Bei­trags­zu­schuss für Kita-Kinder"
+        },
+        {
+          "text": "Mit Selbstbewusstsein",
+          "hyph": "Mit Selbst­be­wusst­sein"
+        },
+        {
+          "text": "Außergewöhnliches Gemeinschaftsgefühl",
+          "hyph": "Außer­ge­wöhn­li­ches Gemein­schafts­ge­fühl"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "salt": "cae2d62a9cd37c47",
+      "valid_lines": [
+        "2d986107e3e96bbdee5a60fb",
+        "9b86d4bfdac23b56d3f0be2c"
+      ],
+      "cells": [
+        {
+          "text": "Drittstärkste Volkswirtschaft",
+          "hyph": "Dritt­stärkste Volks­wirt­schaft"
+        },
+        {
+          "text": "Bemerkenswerte Eindrücke",
+          "hyph": "Bemer­kens­werte Ein­drü­cke"
+        },
+        {
+          "text": "Widersprüche der Moderne",
+          "hyph": "Wider­sprü­che der Moderne"
+        },
+        {
+          "text": "Jugendproteste",
+          "hyph": "Jugend­pro­teste"
+        },
+        {
+          "text": "Vermögensaufbau für alle Generationen",
+          "hyph": "Ver­mö­gens­auf­bau für alle Gene­ra­tio­nen"
+        },
+        {
+          "text": "Und ich will Ihnen sagen: Sie haben recht!",
+          "hyph": "Und ich will Ihnen sagen: Sie haben recht!"
+        },
+        {
+          "text": "Gründerboom",
+          "hyph": "Grün­der­boom"
+        },
+        {
+          "text": "Vieles haben wir selbst in der Hand",
+          "hyph": "Vieles haben wir selbst in der Hand"
+        },
+        {
+          "text": "Mit Selbstbewusstsein",
+          "hyph": "Mit Selbst­be­wusst­sein"
+        },
+        {
+          "text": "Familienarbeitszeit-Modell",
+          "hyph": "Fami­li­en­ar­beits­zeit-Modell"
+        },
+        {
+          "text": "Gesamtwirtschaftliche Strategie",
+          "hyph": "Gesamt­wirt­schaft­li­che Stra­te­gie"
+        },
+        {
+          "text": "Moderne Industrie",
+          "hyph": "Moderne Indus­trie"
+        },
+        {
+          "text": "Die Lage in der Welt",
+          "hyph": "Die Lage in der Welt"
+        },
+        {
+          "text": "Herabsetzung und Schamlosigkeit",
+          "hyph": "Her­ab­set­zung und Scham­lo­sig­keit"
+        },
+        {
+          "text": "Wenn die Demokratie Zeit braucht",
+          "hyph": "Wenn die Demo­kra­tie Zeit braucht"
+        },
+        {
+          "text": "Zukunft der Arbeitsplätze",
+          "hyph": "Zukunft der Arbeits­plätze"
+        },
+        {
+          "text": "Ganz frei von Sorgen",
+          "hyph": "Ganz frei von Sorgen"
+        },
+        {
+          "text": "80 Millionen Lebensgeschichten",
+          "hyph": "80 Mil­lio­nen Lebens­ge­schich­ten"
+        },
+        {
+          "text": "Vereine und Kirchen",
+          "hyph": "Ver­eine und Kir­chen"
+        },
+        {
+          "text": "Dauerempörung",
+          "hyph": "Dau­er­em­pö­rung"
+        },
+        {
+          "text": "Fürsorge und Solidarität",
+          "hyph": "Für­sorge und Soli­da­ri­tät"
+        },
+        {
+          "text": "Jürgen Klopp",
+          "hyph": "Jürgen Klopp"
+        },
+        {
+          "text": "Keine Selbstverständlichkeit",
+          "hyph": "Keine Selbst­ver­ständ­lich­keit"
+        },
+        {
+          "text": "Niedrigwasser",
+          "hyph": "Nied­rig­was­ser"
+        },
+        {
+          "text": "Bildungschancen Ihrer Kinder",
+          "hyph": "Bil­dungs­chan­cen Ihrer Kinder"
+        },
+        {
+          "text": "Trachtenvereine und Musikkapellen",
+          "hyph": "Trach­ten­ver­eine und Musik­ka­pel­len"
+        },
+        {
+          "text": "Freiheitliche Demokratie",
+          "hyph": "Frei­heit­li­che Demo­kra­tie"
+        },
+        {
+          "text": "Geburtenkrise",
+          "hyph": "Gebur­ten­krise"
+        },
+        {
+          "text": "Stürmische Zeiten",
+          "hyph": "Stür­mi­sche Zeiten"
+        },
+        {
+          "text": "Frühstart-Rente",
+          "hyph": "Früh­start-Rente"
+        },
+        {
+          "text": "Gesundheit, Pflege und Rente",
+          "hyph": "Gesund­heit, Pflege und Rente"
+        },
+        {
+          "text": "Zwischen den Jahren",
+          "hyph": "Zwi­schen den Jahren"
+        },
+        {
+          "text": "Wohlstand für Alle",
+          "hyph": "Wohl­stand für Alle"
+        },
+        {
+          "text": "Solarstrom-Rekord",
+          "hyph": "Solar­strom-Rekord"
+        },
+        {
+          "text": "Frühkoordinierung",
+          "hyph": "Früh­ko­or­di­nie­rung"
+        },
+        {
+          "text": "Mit Herz und Hand",
+          "hyph": "Mit Herz und Hand"
+        },
+        {
+          "text": "Starker Mittelstand",
+          "hyph": "Star­ker Mit­tel­stand"
+        },
+        {
+          "text": "Politik der Mitte",
+          "hyph": "Poli­tik der Mitte"
+        },
+        {
+          "text": "Wirtschaft wächst wieder",
+          "hyph": "Wirt­schaft wächst wieder"
+        },
+        {
+          "text": "Hoffnung und Zuversicht",
+          "hyph": "Hoff­nung und Zuver­sicht"
+        },
+        {
+          "text": "Neues Jahr 2027",
+          "hyph": "Neues Jahr 2027"
+        },
+        {
+          "text": "Thunfisch in der Nordsee",
+          "hyph": "Thun­fisch in der Nord­see"
+        },
+        {
+          "text": "Marode Brücken",
+          "hyph": "Marode Brü­cken"
+        },
+        {
+          "text": "Soldatinnen und Soldaten",
+          "hyph": "Sol­da­tin­nen und Sol­da­ten"
+        },
+        {
+          "text": "Bauturbo",
+          "hyph": "Bau­turbo"
+        },
+        {
+          "text": "Der 90. Geburtstag der Oma kann warten",
+          "hyph": "Der 90. Geburts­tag der Oma kann warten"
+        },
+        {
+          "text": "Moderner, digitaler Staat",
+          "hyph": "Moder­ner, digi­ta­ler Staat"
+        },
+        {
+          "text": "Rückkehr des Wehrdienstes",
+          "hyph": "Rück­kehr des Wehr­diens­tes"
+        },
+        {
+          "text": "Altersvorsorgedepot",
+          "hyph": "Alters­vor­sor­ge­de­pot"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "salt": "2dc112a46e5fbe21",
+      "valid_lines": [
+        "373bd3584d6f29ea488b8424",
+        "41e8717d10cf57f6d2cf597a"
+      ],
+      "cells": [
+        {
+          "text": "Radikale Kräfte",
+          "hyph": "Radi­kale Kräfte"
+        },
+        {
+          "text": "Fürsorge und Solidarität",
+          "hyph": "Für­sorge und Soli­da­ri­tät"
+        },
+        {
+          "text": "Schöner Jahreswechsel",
+          "hyph": "Schö­ner Jah­res­wech­sel"
+        },
+        {
+          "text": "Vermögensaufbau für alle Generationen",
+          "hyph": "Ver­mö­gens­auf­bau für alle Gene­ra­tio­nen"
+        },
+        {
+          "text": "Herausfordernder Weg",
+          "hyph": "Her­aus­for­dern­der Weg"
+        },
+        {
+          "text": "Kein Zweckoptimismus",
+          "hyph": "Kein Zweck­op­ti­mis­mus"
+        },
+        {
+          "text": "Deutschland hält zusammen",
+          "hyph": "Deutsch­land hält zusam­men"
+        },
+        {
+          "text": "Widersprüche der Moderne",
+          "hyph": "Wider­sprü­che der Moderne"
+        },
+        {
+          "text": "Im besten Interesse",
+          "hyph": "Im besten Inter­esse"
+        },
+        {
+          "text": "Straße von Hormus",
+          "hyph": "Straße von Hormus"
+        },
+        {
+          "text": "Frühstart-Rente",
+          "hyph": "Früh­start-Rente"
+        },
+        {
+          "text": "Zuckersteuer",
+          "hyph": "Zucker­steuer"
+        },
+        {
+          "text": "Sozialer Zusammenhalt",
+          "hyph": "Sozia­ler Zusam­men­halt"
+        },
+        {
+          "text": "Das Handy beiseitelegen",
+          "hyph": "Das Handy bei­sei­te­le­gen"
+        },
+        {
+          "text": "Bemerkenswerte Eindrücke",
+          "hyph": "Bemer­kens­werte Ein­drü­cke"
+        },
+        {
+          "text": "Gesundheit, Pflege und Rente",
+          "hyph": "Gesund­heit, Pflege und Rente"
+        },
+        {
+          "text": "Schlimmste Waldbrände",
+          "hyph": "Schlimmste Wald­brände"
+        },
+        {
+          "text": "Dieser Albtraum",
+          "hyph": "Dieser Alb­traum"
+        },
+        {
+          "text": "Auf uns ist Verlass",
+          "hyph": "Auf uns ist Ver­lass"
+        },
+        {
+          "text": "150 Gesetze geräuschlos beschlossen",
+          "hyph": "150 Gesetze geräusch­los beschlos­sen"
+        },
+        {
+          "text": "Gründerboom",
+          "hyph": "Grün­der­boom"
+        },
+        {
+          "text": "Bauturbo",
+          "hyph": "Bau­turbo"
+        },
+        {
+          "text": "80 Millionen Lebensgeschichten",
+          "hyph": "80 Mil­lio­nen Lebens­ge­schich­ten"
+        },
+        {
+          "text": "Ich habe es gerne getan",
+          "hyph": "Ich habe es gerne getan"
+        },
+        {
+          "text": "Stabilität in Europa",
+          "hyph": "Sta­bi­li­tät in Europa"
+        },
+        {
+          "text": "Stürmische Zeiten",
+          "hyph": "Stür­mi­sche Zeiten"
+        },
+        {
+          "text": "Hoffnung und Zuversicht",
+          "hyph": "Hoff­nung und Zuver­sicht"
+        },
+        {
+          "text": "Vielfalt ist keine Last, sie ist unsere Stärke",
+          "hyph": "Viel­falt ist keine Last, sie ist unsere Stärke"
+        },
+        {
+          "text": "Aura",
+          "hyph": "Aura"
+        },
+        {
+          "text": "Ehrenamtliches Engagement",
+          "hyph": "Ehren­amt­li­ches Enga­ge­ment"
+        },
+        {
+          "text": "Deutscher Schulpreis",
+          "hyph": "Deut­scher Schul­preis"
+        },
+        {
+          "text": "Aufmerksam und wehrhaft",
+          "hyph": "Auf­merk­sam und wehr­haft"
+        },
+        {
+          "text": "Weltbild nicht verengen",
+          "hyph": "Welt­bild nicht ver­en­gen"
+        },
+        {
+          "text": "Femizid",
+          "hyph": "Femi­zid"
+        },
+        {
+          "text": "Gemeinsam mehr Zuversicht wagen",
+          "hyph": "Gemein­sam mehr Zuver­sicht wagen"
+        },
+        {
+          "text": "Deregulierung und Sozialabbau",
+          "hyph": "Dere­gu­lie­rung und Sozi­al­ab­bau"
+        },
+        {
+          "text": "Soldatinnen und Soldaten",
+          "hyph": "Sol­da­tin­nen und Sol­da­ten"
+        },
+        {
+          "text": "Zu hoher Krankenstand",
+          "hyph": "Zu hoher Kran­ken­stand"
+        },
+        {
+          "text": "Tankrabatt",
+          "hyph": "Tan­kra­batt"
+        },
+        {
+          "text": "Wirtschaft wächst wieder",
+          "hyph": "Wirt­schaft wächst wieder"
+        },
+        {
+          "text": "Schutz vor Kriminalität",
+          "hyph": "Schutz vor Kri­mi­na­li­tät"
+        },
+        {
+          "text": "Der 90. Geburtstag der Oma kann warten",
+          "hyph": "Der 90. Geburts­tag der Oma kann warten"
+        },
+        {
+          "text": "In vielen kleinen Schritten",
+          "hyph": "In vielen klei­nen Schrit­ten"
+        },
+        {
+          "text": "Bewegte Zeiten meistern",
+          "hyph": "Bewegte Zeiten meis­tern"
+        },
+        {
+          "text": "Der große Hebel",
+          "hyph": "Der große Hebel"
+        },
+        {
+          "text": "Freiheitliche Demokratie",
+          "hyph": "Frei­heit­li­che Demo­kra­tie"
+        },
+        {
+          "text": "Beitragszuschuss für Kita-Kinder",
+          "hyph": "Bei­trags­zu­schuss für Kita-Kinder"
+        },
+        {
+          "text": "Mit Tatkraft und Kompass",
+          "hyph": "Mit Tat­kraft und Kom­pass"
+        },
+        {
+          "text": "Besuch bei der Feuerwehr",
+          "hyph": "Besuch bei der Feu­er­wehr"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "salt": "d1e96a31008136e4",
+      "valid_lines": [
+        "6166957d24ec36042372af4d",
+        "9c826a95ec647f6ffc78ad80"
+      ],
+      "cells": [
+        {
+          "text": "Hoffnung und Zuversicht",
+          "hyph": "Hoff­nung und Zuver­sicht"
+        },
+        {
+          "text": "Jüngste Wahlen",
+          "hyph": "Jüngste Wahlen"
+        },
+        {
+          "text": "Vermögensaufbau für alle Generationen",
+          "hyph": "Ver­mö­gens­auf­bau für alle Gene­ra­tio­nen"
+        },
+        {
+          "text": "Drittstärkste Volkswirtschaft",
+          "hyph": "Dritt­stärkste Volks­wirt­schaft"
+        },
+        {
+          "text": "Aufmerksam und wehrhaft",
+          "hyph": "Auf­merk­sam und wehr­haft"
+        },
+        {
+          "text": "Ein unkomplizierter Staat",
+          "hyph": "Ein unkom­pli­zier­ter Staat"
+        },
+        {
+          "text": "Weihnachtstage genießen",
+          "hyph": "Weih­nachts­tage genie­ßen"
+        },
+        {
+          "text": "Gelebte Freiheit",
+          "hyph": "Gelebte Frei­heit"
+        },
+        {
+          "text": "Kein Zweckoptimismus",
+          "hyph": "Kein Zweck­op­ti­mis­mus"
+        },
+        {
+          "text": "Marode Brücken",
+          "hyph": "Marode Brü­cken"
+        },
+        {
+          "text": "Deregulierung und Sozialabbau",
+          "hyph": "Dere­gu­lie­rung und Sozi­al­ab­bau"
+        },
+        {
+          "text": "Besuch bei der Feuerwehr",
+          "hyph": "Besuch bei der Feu­er­wehr"
+        },
+        {
+          "text": "Sozialer Zusammenhalt",
+          "hyph": "Sozia­ler Zusam­men­halt"
+        },
+        {
+          "text": "Vieles haben wir selbst in der Hand",
+          "hyph": "Vieles haben wir selbst in der Hand"
+        },
+        {
+          "text": "Beichtstuhlgespräche",
+          "hyph": "Beicht­stuhl­ge­sprä­che"
+        },
+        {
+          "text": "Neue Aktivrente",
+          "hyph": "Neue Aktiv­rente"
+        },
+        {
+          "text": "Zukunft der Arbeitsplätze",
+          "hyph": "Zukunft der Arbeits­plätze"
+        },
+        {
+          "text": "Jeder vierte Neuwagen elektrisch",
+          "hyph": "Jeder vierte Neu­wa­gen elek­trisch"
+        },
+        {
+          "text": "Keine Selbstverständlichkeit",
+          "hyph": "Keine Selbst­ver­ständ­lich­keit"
+        },
+        {
+          "text": "Ragebait",
+          "hyph": "Rage­bait"
+        },
+        {
+          "text": "Was gelungen ist, das schützen wir",
+          "hyph": "Was gelun­gen ist, das schüt­zen wir"
+        },
+        {
+          "text": "Staatsquote auf 45 Prozent",
+          "hyph": "Staats­quote auf 45 Pro­zent"
+        },
+        {
+          "text": "Bildungschancen Ihrer Kinder",
+          "hyph": "Bil­dungs­chan­cen Ihrer Kinder"
+        },
+        {
+          "text": "Kanzlermehrheit",
+          "hyph": "Kanz­ler­mehr­heit"
+        },
+        {
+          "text": "Wir leben in Sicherheit",
+          "hyph": "Wir leben in Sicher­heit"
+        },
+        {
+          "text": "Schöner Jahreswechsel",
+          "hyph": "Schö­ner Jah­res­wech­sel"
+        },
+        {
+          "text": "Noch stärker ins Umsetzen kommen",
+          "hyph": "Noch stär­ker ins Umset­zen kommen"
+        },
+        {
+          "text": "Und ich will Ihnen sagen: Sie haben recht!",
+          "hyph": "Und ich will Ihnen sagen: Sie haben recht!"
+        },
+        {
+          "text": "Jürgen Klopp",
+          "hyph": "Jürgen Klopp"
+        },
+        {
+          "text": "Außergewöhnliches Gemeinschaftsgefühl",
+          "hyph": "Außer­ge­wöhn­li­ches Gemein­schafts­ge­fühl"
+        },
+        {
+          "text": "Schutz vor Kriminalität",
+          "hyph": "Schutz vor Kri­mi­na­li­tät"
+        },
+        {
+          "text": "Haushaltslöcher",
+          "hyph": "Haus­halts­lö­cher"
+        },
+        {
+          "text": "In vielen kleinen Schritten",
+          "hyph": "In vielen klei­nen Schrit­ten"
+        },
+        {
+          "text": "Der große Hebel",
+          "hyph": "Der große Hebel"
+        },
+        {
+          "text": "Weitere Sozialkürzungen",
+          "hyph": "Wei­tere Sozi­al­kür­zun­gen"
+        },
+        {
+          "text": "Notwendige Reformen",
+          "hyph": "Not­wen­dige Refor­men"
+        },
+        {
+          "text": "Crashout",
+          "hyph": "Cras­hout"
+        },
+        {
+          "text": "Gemeinsam mehr Zuversicht wagen",
+          "hyph": "Gemein­sam mehr Zuver­sicht wagen"
+        },
+        {
+          "text": "Außerordentliche technologische Entwicklungen",
+          "hyph": "Außer­or­dent­li­che tech­no­lo­gi­sche Ent­wick­lun­gen"
+        },
+        {
+          "text": "Im besten Interesse",
+          "hyph": "Im besten Inter­esse"
+        },
+        {
+          "text": "KI übernimmt bald den eigenen Job",
+          "hyph": "KI über­nimmt bald den eige­nen Job"
+        },
+        {
+          "text": "Vertrauen wir unserer Stärke",
+          "hyph": "Ver­trauen wir unse­rer Stärke"
+        },
+        {
+          "text": "Mit Selbstbewusstsein",
+          "hyph": "Mit Selbst­be­wusst­sein"
+        },
+        {
+          "text": "Mit Herz und Hand",
+          "hyph": "Mit Herz und Hand"
+        },
+        {
+          "text": "Vorlesemonitor",
+          "hyph": "Vor­le­se­mo­ni­tor"
+        },
+        {
+          "text": "Moderner, digitaler Staat",
+          "hyph": "Moder­ner, digi­ta­ler Staat"
+        },
+        {
+          "text": "Starker Mittelstand",
+          "hyph": "Star­ker Mit­tel­stand"
+        },
+        {
+          "text": "Visionäre Kraft",
+          "hyph": "Visio­näre Kraft"
+        },
+        {
+          "text": "Frühstart-Rente",
+          "hyph": "Früh­start-Rente"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "salt": "eb1592ab514a9aba",
+      "valid_lines": [
+        "15b461d09d4f0bfcbc9abec4",
+        "de7ab15fddf160e338f68159"
+      ],
+      "cells": [
+        {
+          "text": "Nicht mehr bezahlbar",
+          "hyph": "Nicht mehr bezahl­bar"
+        },
+        {
+          "text": "Familienarbeitszeit-Modell",
+          "hyph": "Fami­li­en­ar­beits­zeit-Modell"
+        },
+        {
+          "text": "Regenbogenkiez",
+          "hyph": "Regen­bo­gen­kiez"
+        },
+        {
+          "text": "Von ganzem Herzen",
+          "hyph": "Von ganzem Herzen"
+        },
+        {
+          "text": "Außerordentliche technologische Entwicklungen",
+          "hyph": "Außer­or­dent­li­che tech­no­lo­gi­sche Ent­wick­lun­gen"
+        },
+        {
+          "text": "Radikale Kräfte",
+          "hyph": "Radi­kale Kräfte"
+        },
+        {
+          "text": "Zwischen den Jahren",
+          "hyph": "Zwi­schen den Jahren"
+        },
+        {
+          "text": "Vielfalt ist keine Last, sie ist unsere Stärke",
+          "hyph": "Viel­falt ist keine Last, sie ist unsere Stärke"
+        },
+        {
+          "text": "Wohlstand für Alle",
+          "hyph": "Wohl­stand für Alle"
+        },
+        {
+          "text": "Verirrter Buckelwal",
+          "hyph": "Ver­irr­ter Buckel­wal"
+        },
+        {
+          "text": "Besuch bei der Feuerwehr",
+          "hyph": "Besuch bei der Feu­er­wehr"
+        },
+        {
+          "text": "Rückkehr des Wehrdienstes",
+          "hyph": "Rück­kehr des Wehr­diens­tes"
+        },
+        {
+          "text": "Wirtschaft wächst wieder",
+          "hyph": "Wirt­schaft wächst wieder"
+        },
+        {
+          "text": "Anpassungskrise",
+          "hyph": "Anpas­sungs­krise"
+        },
+        {
+          "text": "Ganz frei von Sorgen",
+          "hyph": "Ganz frei von Sorgen"
+        },
+        {
+          "text": "Mit Entschlossenheit",
+          "hyph": "Mit Ent­schlos­sen­heit"
+        },
+        {
+          "text": "Weihnachtstage genießen",
+          "hyph": "Weih­nachts­tage genie­ßen"
+        },
+        {
+          "text": "Deutscher Schulpreis",
+          "hyph": "Deut­scher Schul­preis"
+        },
+        {
+          "text": "Deutschland hält zusammen",
+          "hyph": "Deutsch­land hält zusam­men"
+        },
+        {
+          "text": "Gegenmittel zu Hass und Wut",
+          "hyph": "Gegen­mit­tel zu Hass und Wut"
+        },
+        {
+          "text": "Ein unkomplizierter Staat",
+          "hyph": "Ein unkom­pli­zier­ter Staat"
+        },
+        {
+          "text": "Anker der Stabilität und Sicherheit",
+          "hyph": "Anker der Sta­bi­li­tät und Sicher­heit"
+        },
+        {
+          "text": "Aura",
+          "hyph": "Aura"
+        },
+        {
+          "text": "Silicon Valley Europas",
+          "hyph": "Sili­con Valley Euro­pas"
+        },
+        {
+          "text": "Moderner, digitaler Staat",
+          "hyph": "Moder­ner, digi­ta­ler Staat"
+        },
+        {
+          "text": "Jugendproteste",
+          "hyph": "Jugend­pro­teste"
+        },
+        {
+          "text": "Jüngste Wahlen",
+          "hyph": "Jüngste Wahlen"
+        },
+        {
+          "text": "Aufmerksam und wehrhaft",
+          "hyph": "Auf­merk­sam und wehr­haft"
+        },
+        {
+          "text": "Verlust und Umbruch",
+          "hyph": "Ver­lust und Umbruch"
+        },
+        {
+          "text": "Ein bisschen besser und lebenswerter",
+          "hyph": "Ein biss­chen besser und lebens­wer­ter"
+        },
+        {
+          "text": "Stabilität in Europa",
+          "hyph": "Sta­bi­li­tät in Europa"
+        },
+        {
+          "text": "Beichtstuhlgespräche",
+          "hyph": "Beicht­stuhl­ge­sprä­che"
+        },
+        {
+          "text": "Visionäre Kraft",
+          "hyph": "Visio­näre Kraft"
+        },
+        {
+          "text": "Notwendige Reformen",
+          "hyph": "Not­wen­dige Refor­men"
+        },
+        {
+          "text": "Weltbild nicht verengen",
+          "hyph": "Welt­bild nicht ver­en­gen"
+        },
+        {
+          "text": "Maschinenraum des Parlamentarismus",
+          "hyph": "Maschi­nen­raum des Par­la­men­ta­ris­mus"
+        },
+        {
+          "text": "Neue Aktivrente",
+          "hyph": "Neue Aktiv­rente"
+        },
+        {
+          "text": "Schmerzhafte Reformen",
+          "hyph": "Schmerz­hafte Refor­men"
+        },
+        {
+          "text": "Die Lage in der Welt",
+          "hyph": "Die Lage in der Welt"
+        },
+        {
+          "text": "Zverev Nummer 1",
+          "hyph": "Zverev Nummer 1"
+        },
+        {
+          "text": "Kein Zweckoptimismus",
+          "hyph": "Kein Zweck­op­ti­mis­mus"
+        },
+        {
+          "text": "Jeder vierte Neuwagen elektrisch",
+          "hyph": "Jeder vierte Neu­wa­gen elek­trisch"
+        },
+        {
+          "text": "Altersvorsorgedepot",
+          "hyph": "Alters­vor­sor­ge­de­pot"
+        },
+        {
+          "text": "Wenn die Demokratie Zeit braucht",
+          "hyph": "Wenn die Demo­kra­tie Zeit braucht"
+        },
+        {
+          "text": "Neues Jahr 2027",
+          "hyph": "Neues Jahr 2027"
+        },
+        {
+          "text": "Vereine und Kirchen",
+          "hyph": "Ver­eine und Kir­chen"
+        },
+        {
+          "text": "Mit Herz und Hand",
+          "hyph": "Mit Herz und Hand"
+        },
+        {
+          "text": "Ehrenamtliches Engagement",
+          "hyph": "Ehren­amt­li­ches Enga­ge­ment"
+        },
+        {
+          "text": "Gesundheit, Pflege und Rente",
+          "hyph": "Gesund­heit, Pflege und Rente"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "salt": "2dc4470a4169931e",
+      "valid_lines": [
+        "05968bf6bd409dbcfa66b842",
+        "a6e1b7ef48389f754ea62b2e"
+      ],
+      "cells": [
+        {
+          "text": "Die Lage in der Welt",
+          "hyph": "Die Lage in der Welt"
+        },
+        {
+          "text": "Zu hoher Krankenstand",
+          "hyph": "Zu hoher Kran­ken­stand"
+        },
+        {
+          "text": "Crashout",
+          "hyph": "Cras­hout"
+        },
+        {
+          "text": "Geheimdienstreform",
+          "hyph": "Geheim­dienst­re­form"
+        },
+        {
+          "text": "Niedrigwasser",
+          "hyph": "Nied­rig­was­ser"
+        },
+        {
+          "text": "Ehrenamtliches Engagement",
+          "hyph": "Ehren­amt­li­ches Enga­ge­ment"
+        },
+        {
+          "text": "Politik der Mitte",
+          "hyph": "Poli­tik der Mitte"
+        },
+        {
+          "text": "80 Millionen Lebensgeschichten",
+          "hyph": "80 Mil­lio­nen Lebens­ge­schich­ten"
+        },
+        {
+          "text": "Schlimmste Waldbrände",
+          "hyph": "Schlimmste Wald­brände"
+        },
+        {
+          "text": "Stolz auf unser Land",
+          "hyph": "Stolz auf unser Land"
+        },
+        {
+          "text": "Dieser Albtraum",
+          "hyph": "Dieser Alb­traum"
+        },
+        {
+          "text": "Jüngste Wahlen",
+          "hyph": "Jüngste Wahlen"
+        },
+        {
+          "text": "Gründerboom",
+          "hyph": "Grün­der­boom"
+        },
+        {
+          "text": "Neue Aktivrente",
+          "hyph": "Neue Aktiv­rente"
+        },
+        {
+          "text": "Wohltuende Atempause",
+          "hyph": "Wohl­tu­ende Atem­pause"
+        },
+        {
+          "text": "Verirrter Buckelwal",
+          "hyph": "Ver­irr­ter Buckel­wal"
+        },
+        {
+          "text": "Drittstärkste Volkswirtschaft",
+          "hyph": "Dritt­stärkste Volks­wirt­schaft"
+        },
+        {
+          "text": "GTA 6",
+          "hyph": "GTA 6"
+        },
+        {
+          "text": "Herausfordernder Weg",
+          "hyph": "Her­aus­for­dern­der Weg"
+        },
+        {
+          "text": "Von ganzem Herzen",
+          "hyph": "Von ganzem Herzen"
+        },
+        {
+          "text": "Thunfisch in der Nordsee",
+          "hyph": "Thun­fisch in der Nord­see"
+        },
+        {
+          "text": "Ganz frei von Sorgen",
+          "hyph": "Ganz frei von Sorgen"
+        },
+        {
+          "text": "Endloser Krieg im Sudan",
+          "hyph": "End­lo­ser Krieg im Sudan"
+        },
+        {
+          "text": "Verlust und Umbruch",
+          "hyph": "Ver­lust und Umbruch"
+        },
+        {
+          "text": "Radikale Kräfte",
+          "hyph": "Radi­kale Kräfte"
+        },
+        {
+          "text": "Riemann Hypothese",
+          "hyph": "Rie­mann Hypo­these"
+        },
+        {
+          "text": "Maschinenraum des Parlamentarismus",
+          "hyph": "Maschi­nen­raum des Par­la­men­ta­ris­mus"
+        },
+        {
+          "text": "Nicht mehr bezahlbar",
+          "hyph": "Nicht mehr bezahl­bar"
+        },
+        {
+          "text": "Weihnachtstage genießen",
+          "hyph": "Weih­nachts­tage genie­ßen"
+        },
+        {
+          "text": "Keine Selbstverständlichkeit",
+          "hyph": "Keine Selbst­ver­ständ­lich­keit"
+        },
+        {
+          "text": "Neues Jahr 2027",
+          "hyph": "Neues Jahr 2027"
+        },
+        {
+          "text": "Moderne Industrie",
+          "hyph": "Moderne Indus­trie"
+        },
+        {
+          "text": "Vertrauen wir unserer Stärke",
+          "hyph": "Ver­trauen wir unse­rer Stärke"
+        },
+        {
+          "text": "Zukunft der Arbeitsplätze",
+          "hyph": "Zukunft der Arbeits­plätze"
+        },
+        {
+          "text": "Lifestyle-Teilzeit",
+          "hyph": "Life­style-Teil­zeit"
+        },
+        {
+          "text": "Wir leben in Sicherheit",
+          "hyph": "Wir leben in Sicher­heit"
+        },
+        {
+          "text": "Bemerkenswerte Eindrücke",
+          "hyph": "Bemer­kens­werte Ein­drü­cke"
+        },
+        {
+          "text": "Anker der Stabilität und Sicherheit",
+          "hyph": "Anker der Sta­bi­li­tät und Sicher­heit"
+        },
+        {
+          "text": "Rechnung an der Tankstelle",
+          "hyph": "Rech­nung an der Tank­stelle"
+        },
+        {
+          "text": "Staatsquote auf 45 Prozent",
+          "hyph": "Staats­quote auf 45 Pro­zent"
+        },
+        {
+          "text": "Sozialer Zusammenhalt",
+          "hyph": "Sozia­ler Zusam­men­halt"
+        },
+        {
+          "text": "Haushaltslöcher",
+          "hyph": "Haus­halts­lö­cher"
+        },
+        {
+          "text": "Auf uns ist Verlass",
+          "hyph": "Auf uns ist Ver­lass"
+        },
+        {
+          "text": "Das Handy beiseitelegen",
+          "hyph": "Das Handy bei­sei­te­le­gen"
+        },
+        {
+          "text": "Mit Entschlossenheit",
+          "hyph": "Mit Ent­schlos­sen­heit"
+        },
+        {
+          "text": "Trachtenvereine und Musikkapellen",
+          "hyph": "Trach­ten­ver­eine und Musik­ka­pel­len"
+        },
+        {
+          "text": "Tankrabatt",
+          "hyph": "Tan­kra­batt"
+        },
+        {
+          "text": "Schutz vor Kriminalität",
+          "hyph": "Schutz vor Kri­mi­na­li­tät"
+        },
+        {
+          "text": "Herabsetzung und Schamlosigkeit",
+          "hyph": "Her­ab­set­zung und Scham­lo­sig­keit"
+        }
+      ]
+    }
+  ]
+}

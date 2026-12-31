@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Neujahrsbingo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="fireworks-canvas" aria-hidden="true"></canvas>
+
+  <div class="app-shell">
+    <!-- Loading / Error State -->
+    <section id="status-view" class="status-view" aria-live="polite">
+      <div class="status-card">
+        <div class="spinner" id="status-spinner" aria-hidden="true"></div>
+        <p id="status-message">Bingokarten werden geladen …</p>
+      </div>
+    </section>
+
+    <!-- Start Screen: Card Selection -->
+    <main id="start-view" class="view hidden" aria-label="Kartenauswahl">
+      <div class="paper-card start-paper">
+        <header class="festive-header">
+          <div class="header-row">
+            <svg class="firework-icon" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g stroke="#1B365D" stroke-width="2.2" stroke-linecap="round" fill="none">
+                <line x1="60" y1="12" x2="60" y2="34"/>
+                <line x1="60" y1="86" x2="60" y2="108"/>
+                <line x1="12" y1="60" x2="34" y2="60"/>
+                <line x1="86" y1="60" x2="108" y2="60"/>
+                <line x1="26" y1="26" x2="42" y2="42"/>
+                <line x1="78" y1="78" x2="94" y2="94"/>
+                <line x1="94" y1="26" x2="78" y2="42"/>
+                <line x1="42" y1="78" x2="26" y2="94"/>
+              </g>
+              <g stroke="#B8860B" stroke-width="1.8" stroke-linecap="round" fill="none">
+                <line x1="60" y1="24" x2="60" y2="44" transform="rotate(22.5 60 60)"/>
+                <line x1="60" y1="24" x2="60" y2="44" transform="rotate(67.5 60 60)"/>
+                <line x1="60" y1="24" x2="60" y2="44" transform="rotate(112.5 60 60)"/>
+                <line x1="60" y1="24" x2="60" y2="44" transform="rotate(157.5 60 60)"/>
+                <line x1="60" y1="24" x2="60" y2="44" transform="rotate(202.5 60 60)"/>
+                <line x1="60" y1="24" x2="60" y2="44" transform="rotate(247.5 60 60)"/>
+                <line x1="60" y1="24" x2="60" y2="44" transform="rotate(292.5 60 60)"/>
+                <line x1="60" y1="24" x2="60" y2="44" transform="rotate(337.5 60 60)"/>
+              </g>
+              <circle cx="60" cy="60" r="5" fill="#B8860B"/>
+              <circle cx="24" cy="45" r="2.2" fill="#B8860B"/>
+              <circle cx="96" cy="44" r="2.2" fill="#B8860B"/>
+              <circle cx="43" cy="96" r="2" fill="#1B365D"/>
+              <circle cx="82" cy="18" r="2" fill="#1B365D"/>
+              <polygon points="100,82 102,87 107,89 102,91 100,96 98,91 93,89 98,87" fill="#B8860B"/>
+              <polygon points="20,76 21.5,80 25.5,81.5 21.5,83 20,87 18.5,83 14.5,81.5 18.5,80" fill="#1B365D"/>
+            </svg>
+            <div class="header-center">
+              <h1 id="start-title">Frohes Neues Jahr!</h1>
+              <p class="subtitle" id="start-subtitle"></p>
+            </div>
+            <svg class="firework-icon" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <g stroke="#1B365D" stroke-width="2.2" stroke-linecap="round" fill="none">
+                <line x1="60" y1="12" x2="60" y2="34"/>
+                <line x1="60" y1="86" x2="60" y2="108"/>
+                <line x1="12" y1="60" x2="34" y2="60"/>
+                <line x1="86" y1="60" x2="108" y2="60"/>
+                <line x1="26" y1="26" x2="42" y2="42"/>
+                <line x1="78" y1="78" x2="94" y2="94"/>
+                <line x1="94" y1="26" x2="78" y2="42"/>
+                <line x1="42" y1="78" x2="26" y2="94"/>
+              </g>
+              <g stroke="#B8860B" stroke-width="1.8" stroke-linecap="round" fill="none">
+                <line x1="60" y1="24" x2="60" y2="44" transform="rotate(22.5 60 60)"/>
+                <line x1="60" y1="24" x2="60" y2="44" transform="rotate(67.5 60 60)"/>
+                <line x1="60" y1="24" x2="60" y2="44" transform="rotate(112.5 60 60)"/>
+                <line x1="60" y1="24" x2="60" y2="44" transform="rotate(157.5 60 60)"/>
+                <line x1="60" y1="24" x2="60" y2="44" transform="rotate(202.5 60 60)"/>
+                <line x1="60" y1="24" x2="60" y2="44" transform="rotate(247.5 60 60)"/>
+                <line x1="60" y1="24" x2="60" y2="44" transform="rotate(292.5 60 60)"/>
+                <line x1="60" y1="24" x2="60" y2="44" transform="rotate(337.5 60 60)"/>
+              </g>
+              <circle cx="60" cy="60" r="5" fill="#B8860B"/>
+              <circle cx="24" cy="45" r="2.2" fill="#B8860B"/>
+              <circle cx="96" cy="44" r="2.2" fill="#B8860B"/>
+              <circle cx="43" cy="96" r="2" fill="#1B365D"/>
+              <circle cx="82" cy="18" r="2" fill="#1B365D"/>
+              <polygon points="100,82 102,87 107,89 102,91 100,96 98,91 93,89 98,87" fill="#B8860B"/>
+              <polygon points="20,76 21.5,80 25.5,81.5 21.5,83 20,87 18.5,83 14.5,81.5 18.5,80" fill="#1B365D"/>
+            </svg>
+          </div>
+          <p class="rules">
+            Sobald Du <strong>sieben</strong> Zitate in einer Zeile, Spalte oder Diagonale erkannt hast,
+            rufe laut und vernehmlich <strong>„Bingo!“</strong>
+          </p>
+        </header>
+
+        <section class="picker-section" aria-labelledby="picker-heading">
+          <h2 id="picker-heading" class="picker-heading">Wähle deine Bingokarte</h2>
+          <p class="picker-hint">Jede Karte ist einzigartig und auf faire Gewinnchancen abgestimmt. Dein Spielstand wird lokal gespeichert.</p>
+          <div id="card-picker-grid" class="card-picker-grid"></div>
+        </section>
+
+        <footer class="card-footer">
+          <p id="start-credits" class="credits"></p>
+        </footer>
+      </div>
+    </main>
+
+    <!-- Game View: Interactive 7x7 Board -->
+    <main id="game-view" class="view hidden" aria-label="Bingokarte">
+      <nav class="top-bar" aria-label="Spielsteuerung">
+        <button type="button" id="btn-back" class="btn btn-ghost">
+          <span aria-hidden="true">&larr;</span> Karten
+        </button>
+
+        <div class="status-pills">
+          <span id="pill-card-id" class="pill pill-navy">Karte #1</span>
+          <span id="pill-progress" class="pill pill-muted">0 / 49</span>
+          <button type="button" id="pill-bingo" class="pill pill-gold hidden" title="Bingo-Details und Feuerwerk anzeigen">
+            &#9733; BINGO!
+          </button>
+        </div>
+
+        <button type="button" id="btn-reset" class="btn btn-ghost btn-danger-subtle">
+          Zurücksetzen
+        </button>
+      </nav>
+
+      <div class="paper-card board-paper">
+        <header class="board-header">
+          <svg class="firework-icon firework-sm" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <g stroke="#1B365D" stroke-width="2.4" stroke-linecap="round" fill="none">
+              <line x1="60" y1="12" x2="60" y2="34"/>
+              <line x1="60" y1="86" x2="60" y2="108"/>
+              <line x1="12" y1="60" x2="34" y2="60"/>
+              <line x1="86" y1="60" x2="108" y2="60"/>
+              <line x1="26" y1="26" x2="42" y2="42"/>
+              <line x1="78" y1="78" x2="94" y2="94"/>
+              <line x1="94" y1="26" x2="78" y2="42"/>
+              <line x1="42" y1="78" x2="26" y2="94"/>
+            </g>
+            <g stroke="#B8860B" stroke-width="2" stroke-linecap="round" fill="none">
+              <line x1="60" y1="24" x2="60" y2="44" transform="rotate(22.5 60 60)"/>
+              <line x1="60" y1="24" x2="60" y2="44" transform="rotate(67.5 60 60)"/>
+              <line x1="60" y1="24" x2="60" y2="44" transform="rotate(112.5 60 60)"/>
+              <line x1="60" y1="24" x2="60" y2="44" transform="rotate(157.5 60 60)"/>
+              <line x1="60" y1="24" x2="60" y2="44" transform="rotate(202.5 60 60)"/>
+              <line x1="60" y1="24" x2="60" y2="44" transform="rotate(247.5 60 60)"/>
+              <line x1="60" y1="24" x2="60" y2="44" transform="rotate(292.5 60 60)"/>
+              <line x1="60" y1="24" x2="60" y2="44" transform="rotate(337.5 60 60)"/>
+            </g>
+            <circle cx="60" cy="60" r="5" fill="#B8860B"/>
+          </svg>
+          <div class="board-header-text">
+            <h1 id="board-title">Frohes Neues Jahr!</h1>
+            <p id="board-subtitle" class="board-subtitle"></p>
+          </div>
+          <svg class="firework-icon firework-sm" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <g stroke="#1B365D" stroke-width="2.4" stroke-linecap="round" fill="none">
+              <line x1="60" y1="12" x2="60" y2="34"/>
+              <line x1="60" y1="86" x2="60" y2="108"/>
+              <line x1="12" y1="60" x2="34" y2="60"/>
+              <line x1="86" y1="60" x2="108" y2="60"/>
+              <line x1="26" y1="26" x2="42" y2="42"/>
+              <line x1="78" y1="78" x2="94" y2="94"/>
+              <line x1="94" y1="26" x2="78" y2="42"/>
+              <line x1="42" y1="78" x2="26" y2="94"/>
+            </g>
+            <g stroke="#B8860B" stroke-width="2" stroke-linecap="round" fill="none">
+              <line x1="60" y1="24" x2="60" y2="44" transform="rotate(22.5 60 60)"/>
+              <line x1="60" y1="24" x2="60" y2="44" transform="rotate(67.5 60 60)"/>
+              <line x1="60" y1="24" x2="60" y2="44" transform="rotate(112.5 60 60)"/>
+              <line x1="60" y1="24" x2="60" y2="44" transform="rotate(157.5 60 60)"/>
+              <line x1="60" y1="24" x2="60" y2="44" transform="rotate(202.5 60 60)"/>
+              <line x1="60" y1="24" x2="60" y2="44" transform="rotate(247.5 60 60)"/>
+              <line x1="60" y1="24" x2="60" y2="44" transform="rotate(292.5 60 60)"/>
+              <line x1="60" y1="24" x2="60" y2="44" transform="rotate(337.5 60 60)"/>
+            </g>
+            <circle cx="60" cy="60" r="5" fill="#B8860B"/>
+          </svg>
+        </header>
+
+        <div id="bingo-grid" class="bingo-grid" role="grid" aria-label="7 mal 7 Neujahrsbingo-Feld"></div>
+
+        <p class="interaction-hint">
+          Tippen: markieren &middot; Gedrückt halten: Zitat vergrößern
+        </p>
+
+        <footer class="card-footer">
+          <p id="board-credits" class="credits"></p>
+          <p id="board-meta" class="card-id"></p>
+        </footer>
+      </div>
+    </main>
+  </div>
+
+  <!-- Long-Press Peek Zoom Modal -->
+  <div id="peek-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="peek-quote">
+    <div class="modal-panel peek-panel">
+      <div class="peek-meta-row">
+        <span id="peek-coord" class="peek-coord">Zeile 1 &middot; Spalte 1</span>
+        <span id="peek-status" class="peek-status">Offen</span>
+      </div>
+      <p id="peek-quote" class="peek-quote"></p>
+      <div class="modal-actions">
+        <button type="button" id="peek-toggle" class="btn btn-primary">Markieren</button>
+        <button type="button" id="peek-close" class="btn btn-secondary">Schließen</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bingo Celebration & Verification Modal -->
+  <div id="bingo-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="bingo-heading">
+    <div class="modal-panel bingo-panel">
+      <div class="bingo-emblem" aria-hidden="true">&#9733;</div>
+      <h2 id="bingo-heading" class="bingo-heading">BINGO!</h2>
+      <p id="bingo-subheading" class="bingo-subheading"></p>
+
+      <div id="bingo-lines-container" class="bingo-lines-container"></div>
+
+      <div class="modal-actions">
+        <button type="button" id="bingo-fireworks-again" class="btn btn-gold">Feuerwerk nochmal!</button>
+        <button type="button" id="bingo-continue" class="btn btn-primary">Weiter spielen</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reset Confirmation Modal -->
+  <div id="reset-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="reset-heading">
+    <div class="modal-panel reset-panel">
+      <h2 id="reset-heading" class="reset-heading">Markierungen zurücksetzen?</h2>
+      <p id="reset-desc" class="reset-desc">Alle markierten Felder dieser Karte werden geleert.</p>
+      <div class="modal-actions">
+        <button type="button" id="reset-confirm" class="btn btn-danger">Ja, zurücksetzen</button>
+        <button type="button" id="reset-cancel" class="btn btn-secondary">Abbrechen</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle Toast for Decoy Line Notice -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

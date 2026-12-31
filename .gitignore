@@ -1,0 +1,15 @@
+# Keep spoiler files, raw transcripts, and local build artifacts out of the public repo
+real_quotes*.json
+decoy_quotes*.json
+quotes_*.json
+host_guide.txt
+neujahrsansprache_*
+*_debug.*
+bingo*.html
+bingo*.pdf
+bingo*.tex
+bingo*.aux
+bingo*.log
+bingo*.out
+__pycache__/
+*.pyc

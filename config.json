@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "old_year": 2026,
+    "new_year": 2027,
+    "chancellor": "unseres Bundeskanzlers Friedrich Merz",
+    "video_url": "https://www.youtube.com/",
+    "guest_credits": null
+  },
+  "settings": {
+    "num_cards": 6,
+    "seed": 20262027,
+    "nulls_per_card": 21,
+    "backup_quotes_count": 2,
+    "max_win_spread_pos": 0.14,
+    "max_win_spread_seconds": 60,
+    "emit_host_guide": true
+  },
+  "files": {
+    "real_quotes": "real_quotes.json",
+    "decoy_quotes": "decoy_quotes.json"
+  }
+}
