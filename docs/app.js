@@ -18,6 +18,9 @@
   const startTitle = document.getElementById("start-title");
   const startSubtitle = document.getElementById("start-subtitle");
   const startCredits = document.getElementById("start-credits");
+  const videoSection = document.getElementById("video-section");
+  const videoCardLink = document.getElementById("video-card-link");
+  const videoCardTitle = document.getElementById("video-card-title");
   const cardPickerGrid = document.getElementById("card-picker-grid");
 
   const gameView = document.getElementById("game-view");
@@ -548,14 +551,17 @@
     const meta = appData.meta;
     document.title = `Neujahrsbingo ${meta.old_year}/${meta.new_year}`;
     startTitle.textContent = `Frohes Neues Jahr ${meta.new_year}!`;
-    const speechLabel = `Neujahrsansprache ${meta.old_year}/${meta.new_year}`;
-    const speechHtml = meta.video_url
-      ? `<a class="speech-link" href="${escapeHtml(meta.video_url)}" target="_blank" rel="noopener noreferrer">${speechLabel} <span class="ext-arrow" aria-hidden="true">&#8599;</span></a>`
-      : `<strong>${speechLabel}</strong>`;
-
     startSubtitle.innerHTML =
-      `${speechHtml}<br>` +
+      `<strong>Neujahrsansprache ${meta.old_year}/${meta.new_year}</strong><br>` +
       `${escapeHtml(meta.chancellor)}.`;
+
+    if (meta.video_url) {
+      videoCardLink.href = meta.video_url;
+      videoCardTitle.textContent = `Neujahrsansprache ${meta.old_year}/${meta.new_year} ansehen`;
+      videoSection.classList.remove("hidden");
+    } else {
+      videoSection.classList.add("hidden");
+    }
     startCredits.textContent = meta.guest_credits || "";
     startCredits.classList.toggle("hidden", !meta.guest_credits);
 
